@@ -1,361 +1,349 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdullah Balaban — Backend Developer</title>
-    <meta name="description" content="Backend Developer & CS Student based in Silicon Valley. Building OpenFuture — a stock risk analysis API from scratch.">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Balaban | Systems-Focused Backend Developer</title>
+<meta name="description" content="Systems-focused Backend Developer & CS Student based in Silicon Valley, building toward production-grade backend systems and GPU computing.">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
+<!-- LOADER -->
+<div id="loader">
+<div class="loader-inner">
+<span class="loader-letters">AB</span>
+<div class="loader-bar"><div class="loader-progress"></div></div>
+</div>
+</div>
 
-    <!-- LOADER -->
-    <div id="loader">
-        <div class="loader-inner">
-            <span class="loader-letters">AB</span>
-            <div class="loader-bar"><div class="loader-progress"></div></div>
-        </div>
-    </div>
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
 
-    <!-- CURSOR -->
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-follower" id="cursor-follower"></div>
+<!-- THEME TOGGLE -->
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+<span class="theme-icon">🌙</span>
+</button>
 
-    <!-- THEME TOGGLE -->
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-        <span class="theme-icon">🌙</span>
-    </button>
+<!-- NAV -->
+<nav id="navbar">
+<span class="nav-name">AB</span>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#story">Story</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<a href="#contact" class="nav-cta">Hire Me</a>
+</nav>
 
-    <!-- NAV -->
-    <nav id="navbar">
-        <span class="nav-name">AB</span>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#story">Story</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="#contact" class="nav-cta">Hire Me</a>
-    </nav>
+<!-- HERO -->
+<section class="hero">
+<div class="hero-bg">
+<div class="hero-blob blob1"></div>
+<div class="hero-blob blob2"></div>
+<div class="hero-blob blob3"></div>
+<div class="grid-overlay"></div>
+</div>
+<div class="hero-content">
+<div class="hero-text">
+<div class="hero-tag">
+<span class="tag-dot"></span>
+Systems-Focused, Entry-Level, Ready to Move Fast
+</div>
+<h1>Abdullah<br><span class="accent" id="typed-name">Balaban</span></h1>
+<p class="hero-role"><span id="typed-role"></span><span class="cursor-blink">|</span></p>
+<p class="hero-location">📍 Silicon Valley, CA, Menlo Park</p>
+<p class="hero-desc">I diagnose hardware for a living and I debug backend systems for the same reason: I don't stop until I find the root cause. 40+ hours a week going deeper into computer science, and moving toward GPU computing and systems-level engineering.</p>
+<div class="hero-stats">
+<div class="stat">
+<strong>40+</strong>
+<span>Hours/week studying</span>
+</div>
+<div class="stat-divider"></div>
+<div class="stat">
+<strong>4</strong>
+<span>Languages spoken</span>
+</div>
+</div>
+<div class="hero-buttons">
+<a href="#contact" class="btn-primary">Get In Touch</a>
+<a href="https://github.com/Abdullahbalaban72" target="_blank" rel="noopener" class="btn-outline">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+GitHub
+</a>
+</div>
+<div class="hero-langs">
+<span>🇹🇷 Turkish</span>
+<span>🇺🇸 English</span>
+<span>🌍 Kurdish</span>
+<span>🇪🇸 Spanish</span>
+</div>
+</div>
+<div class="hero-photo">
+<div class="photo-ring">
+<div class="photo-glow"></div>
+<img src="photo.png" alt="Abdullah Balaban, Backend Developer">
+</div>
+<div class="photo-badge">
+<span class="badge-dot"></span>
+Available for hire
+</div>
+<div class="photo-card">
+<span class="card-icon">⚡</span>
+<div>
+<strong>Backend Dev</strong>
+<span>Flask · SQLite · REST API</span>
+</div>
+</div>
+</div>
+</div>
+<a href="#about" class="scroll-hint">
+<span>Scroll</span>
+<div class="scroll-arrow"></div>
+</a>
+</section>
 
-    <!-- HERO -->
-    <section class="hero">
-        <div class="hero-bg">
-            <div class="hero-blob blob1"></div>
-            <div class="hero-blob blob2"></div>
-            <div class="hero-blob blob3"></div>
-            <div class="grid-overlay"></div>
-        </div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <div class="hero-tag">
-                    <span class="tag-dot"></span>
-                    Open to Internships &amp; Entry-Level Roles
-                </div>
-                <h1>Abdullah<br><span class="accent" id="typed-name">Balaban</span></h1>
-                <p class="hero-role"><span id="typed-role"></span><span class="cursor-blink">|</span></p>
-                <p class="hero-location">📍 Silicon Valley, CA — Menlo Park</p>
-                <p class="hero-desc">30 hours hospitality. 40+ hours coding. Every single week.<br>Building real systems, not tutorial projects.</p>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <strong>40+</strong>
-                        <span>Hours/week studying</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <strong>5</strong>
-                        <span>DB tables designed</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat">
-                        <strong>20+</strong>
-                        <span>LeetCode problems</span>
-                    </div>
-                </div>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn-primary">Get In Touch</a>
-                    <a href="https://github.com/Abdullahbalaban72" target="_blank" rel="noopener" class="btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-                        GitHub
-                    </a>
-                </div>
-                <div class="hero-langs">
-                    <span>🇹🇷 Turkish</span>
-                    <span>🇺🇸 English</span>
-                    <span>🌍 Kurdish</span>
-                    <span>🇪🇸 Spanish</span>
-                </div>
-            </div>
-            <div class="hero-photo">
-                <div class="photo-ring">
-                    <div class="photo-glow"></div>
-                    <img src="photo.png" alt="Abdullah Balaban — Backend Developer">
-                </div>
-                <div class="photo-badge">
-                    <span class="badge-dot"></span>
-                    Available for hire
-                </div>
-                <div class="photo-card">
-                    <span class="card-icon">⚡</span>
-                    <div>
-                        <strong>Backend Dev</strong>
-                        <span>Flask · SQLite · REST API</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <a href="#about" class="scroll-hint">
-            <span>Scroll</span>
-            <div class="scroll-arrow"></div>
-        </a>
-    </section>
+<!-- ABOUT -->
+<section id="about" class="section">
+<div class="container">
+<div class="section-label">Who I Am</div>
+<h2>Not a tutorial developer.<br>A systems thinker who solves real problems.</h2>
+<div class="about-grid">
+<div class="about-card" data-delay="0">
+<div class="about-icon">🏗️</div>
+<h4>Diagnostic Mindset</h4>
+<p>I've spent years as a phone, computer, and iPad repair technician, tracing failures down to the exact faulty component instead of guessing. That's the same instinct I bring to backend systems: find the root cause, not the symptom.</p>
+</div>
+<div class="about-card" data-delay="100">
+<div class="about-icon">🔐</div>
+<h4>Security First</h4>
+<p>Strong data needs a strong foundation, and a strong foundation is secure code. Every system I build starts with that principle, not as an afterthought.</p>
+</div>
+<div class="about-card" data-delay="200">
+<div class="about-icon">🎯</div>
+<h4>Ready Now</h4>
+<p>Working full time as a device repair technician and studying 40+ hours every week on top of it. Every spare hour goes into becoming someone who can walk into a systems team and contribute fast. I am not waiting for permission to start.</p>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-label">Who I Am</div>
-            <h2>Not a tutorial developer.<br>A builder.</h2>
-            <div class="about-grid">
-                <div class="about-card" data-delay="0">
-                    <div class="about-icon">🏗️</div>
-                    <h4>Real Projects</h4>
-                    <p>OpenFuture is not a course project. It's a production-quality REST API with a real database schema, security architecture, and financial logic — built from scratch.</p>
-                </div>
-                <div class="about-card" data-delay="100">
-                    <div class="about-icon">🔐</div>
-                    <h4>Security First</h4>
-                    <p>Strong data needs a strong foundation, and a strong foundation is secure code. Every system I build starts with that principle — not as an afterthought.</p>
-                </div>
-                <div class="about-card" data-delay="200">
-                    <div class="about-icon">🎯</div>
-                    <h4>Ready Now</h4>
-                    <p>Working 30 hours in hospitality. Studying 40+ hours every week. Every single minute after work goes into getting into this industry. I am not waiting.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- STORY -->
+<section id="story" class="section section-dark">
+<div class="container">
+<div class="section-label light">My Story</div>
+<h2 class="light">From Architecture in Turkey<br>to Backend Dev in Silicon Valley</h2>
+<div class="story-grid">
+<div class="story-content">
+<p>I was in my final year of Architecture school in Turkey when I walked away from it and bought a one way ticket to the United States. I left a degree I had almost finished, a language I was fluent in, and everything familiar, with no guarantee any of it would work out. I didn't have a plan. I had a pull I couldn't ignore, and I trusted it.</p>
+<p>When I got to Silicon Valley, I understood why. The energy here is different. People are building things that didn't exist yesterday. I saw engineers solving problems I didn't even know existed, and I felt something I had never felt before. I had to be part of this, even starting from zero, in a second language, with no network and no safety net.</p>
+<p>I enrolled in Computer Science at University of the People and started coding every day. The first time something I built actually worked, I felt unstoppable. That feeling never went away. What pulls me in isn't just writing code, it's understanding the system underneath it: how data moves, where it breaks, why one design holds up under load and another one doesn't.</p>
+<p>What drives me most is something I believe deeply: <strong>people don't see the value in making things that already exist dramatically better.</strong> AI isn't replacing the fundamentals, it's making systems faster, smarter, and more connected to everything else. That intersection of solid backend engineering and real computing power is where I want to work. I'm actively teaching myself C++, GPU computing, and parallel systems, because I want to understand problems all the way down to the hardware, not just the API layer on top of them.</p>
+<p>I work as a phone, computer, and iPad repair technician, right in the middle of Silicon Valley. Every device I open is a problem with a real cause hiding somewhere inside it, and finding it under time pressure is a skill on its own. That's taught me something I carry straight into engineering: <strong>one word, one wrong assumption, can change the entire direction of solving a problem.</strong> Clear communication and disciplined debugging aren't soft skills to me. They're engineering skills.</p>
+<p class="story-closing"><strong>I want to be in that office, at that whiteboard, with a team solving problems that actually matter at scale. That is not a dream. That is a direction, and I am already moving toward it faster than most people realize.</strong></p>
+</div>
+<div class="story-timeline">
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">2019</span>
+<h4>Architecture, Turkey</h4>
+<p>Studied Urban Architecture at Iskenderun Technical University</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">2022</span>
+<h4>The Decision</h4>
+<p>Left final year. Moved to Silicon Valley, United States</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<span class="timeline-year">2023</span>
+<h4>CS at University of the People</h4>
+<p>Enrolled in B.Sc. Computer Science online. Started coding daily</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot active"></div>
+<div class="timeline-content">
+<span class="timeline-year">Now</span>
+<h4>Device Repair Technician, Systems-Focused Learner</h4>
+<p>Fixing phones, computers &amp; iPads by day. 40+ hours a week going deeper into backend systems, C++, and GPU computing. Knocking on every door in Silicon Valley.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- STORY -->
-    <section id="story" class="section section-dark">
-        <div class="container">
-            <div class="section-label light">My Story</div>
-            <h2 class="light">From Architecture in Turkey<br>to Backend Dev in Silicon Valley</h2>
-            <div class="story-grid">
-                <div class="story-content">
-                    <p>I was in my final year of Architecture school in Turkey when I stopped everything and bought a ticket to the United States. Not because I had a plan — because I felt something pulling me.</p>
-                    <p>When I got to Silicon Valley, I understood why. The energy here is different. People are building things that didn't exist yesterday. I saw engineers solving problems I didn't even know existed — and I felt something I had never felt before. I had to be part of this.</p>
-                    <p>I enrolled in Computer Science at University of the People and started coding every day. The first time something I built actually worked, I felt unstoppable. That feeling never went away.</p>
-                    <p>What drives me most is something I believe deeply: <strong>people don't see the value in making things that already exist dramatically better.</strong> AI is not replacing the wheel — it's making the wheel faster, smarter, and more connected to everything else. That intersection of solid backend engineering and intelligent systems is where I want to live.</p>
-                    <p>I work in hospitality surrounded by Silicon Valley every single day. I watch it. I study it. I apply everywhere. And I've learned something from working with people under pressure — <strong>one word can change the entire direction of solving a problem.</strong> Clear communication is not a soft skill. It's an engineering skill.</p>
-                    <p class="story-closing"><strong>I want to be in that office. At that whiteboard. With those teammates. That is not a dream. That is a direction — and I am already moving.</strong></p>
-                </div>
-                <div class="story-timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">2019</span>
-                            <h4>Architecture — Turkey</h4>
-                            <p>Studied Urban Architecture at Iskenderun Technical University</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">2022</span>
-                            <h4>The Decision</h4>
-                            <p>Left final year. Moved to Silicon Valley, United States</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">2023</span>
-                            <h4>CS at University of the People</h4>
-                            <p>Enrolled in B.Sc. Computer Science online. Started coding daily</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot active"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">Now</span>
-                            <h4>Building OpenFuture</h4>
-                            <p>40+ hours/week studying while working. Knocking on every door in Silicon Valley</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<div class="container">
+<div class="section-label">What I'm Building</div>
+<h2>Projects</h2>
+<div class="project-card featured">
+<div class="project-top">
+<div class="project-tags">
+<span class="project-tag featured-tag">⭐ Featured</span>
+<span class="project-tag in-progress">🔨 In Progress</span>
+</div>
+</div>
+<h3>OpenFuture, Stock Risk Analysis API</h3>
+<p>A REST API I'm building from scratch that analyzes stock risk using a year of real historical data from Yahoo Finance. Not finished yet, and I'd rather show honest progress than pretend it's done.</p>
+<div class="progress-section">
+<div class="progress-header">
+<span>Build Progress</span>
+<span class="progress-pct">70%</span>
+</div>
+<div class="progress-bar">
+<div class="progress-fill" data-width="70"></div>
+</div>
+<div class="progress-steps">
+<span class="step done">✓ Database</span>
+<span class="step done">✓ Stock API</span>
+<span class="step done">✓ Auth Service</span>
+<span class="step active">⟳ Auth Routes</span>
+<span class="step">○ Middleware</span>
+<span class="step">○ Deploy</span>
+</div>
+</div>
+<div class="project-features">
+<div class="feature">
+<span class="feature-icon">📊</span>
+<div>
+<strong>3 Core Endpoints</strong>
+<span>Live stock info, risk analysis, full report with volatility &amp; projections</span>
+</div>
+</div>
+<div class="feature">
+<span class="feature-icon">🔐</span>
+<div>
+<strong>Security Architecture</strong>
+<span>User auth, API key management, rate limiting, input validation</span>
+</div>
+</div>
+<div class="feature">
+<span class="feature-icon">🗄️</span>
+<div>
+<strong>Real Database Design</strong>
+<span>5-table SQLite schema with foreign keys, indexes &amp; auto-update triggers</span>
+</div>
+</div>
+<div class="feature">
+<span class="feature-icon">🏛️</span>
+<div>
+<strong>MVC Architecture</strong>
+<span>Clean separation of routes, services, and data layers</span>
+</div>
+</div>
+</div>
+<div class="tech-stack">
+<span>Python</span>
+<span>Flask</span>
+<span>SQLite</span>
+<span>yfinance</span>
+<span>REST API</span>
+<span>Git</span>
+</div>
+<a href="https://github.com/Abdullahbalaban72" target="_blank" rel="noopener" class="btn-outline" style="margin-top:20px;display:inline-flex;">Follow progress on GitHub</a>
+</div>
+</div>
+</section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-        <div class="container">
-            <div class="section-label">What I'm Building</div>
-            <h2>Projects</h2>
+<!-- SKILLS -->
+<section id="skills" class="section section-alt">
+<div class="container">
+<div class="section-label">What I Know</div>
+<h2>Skills</h2>
+<div class="skills-grid">
+<div class="skill-card">
+<div class="skill-icon">💻</div>
+<h4>Languages</h4>
+<div class="skill-tags"><span>Python</span><span>SQL</span><span>HTML</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">⚙️</div>
+<h4>Backend</h4>
+<div class="skill-tags"><span>REST API</span><span>MVC</span><span>Rate Limiting</span><span>Input Validation</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">🧰</div>
+<h4>Frameworks & Tools</h4>
+<div class="skill-tags"><span>Flask</span><span>yfinance</span><span>Git</span><span>Postman</span><span>VS Code</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">🗄️</div>
+<h4>Database</h4>
+<div class="skill-tags"><span>SQLite</span><span>Schema Design</span><span>Triggers</span><span>Indexing</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">🧠</div>
+<h4>CS Concepts</h4>
+<div class="skill-tags"><span>Arrays</span><span>Hash Maps</span><span>Stacks</span><span>Queues</span><span>Big O</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">🔧</div>
+<h4>Hardware &amp; Diagnostics</h4>
+<div class="skill-tags"><span>Phone Repair</span><span>Computer Repair</span><span>iPad Repair</span><span>Component-Level Diagnostics</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">🖥️</div>
+<h4>Actively Learning: Systems &amp; GPU Computing</h4>
+<div class="skill-tags"><span>C++</span><span>CUDA</span><span>GPU Computing</span><span>Parallel Systems</span><span>Linux</span><span>Systems Programming</span></div>
+</div>
+<div class="skill-card">
+<div class="skill-icon">🌍</div>
+<h4>Languages Spoken</h4>
+<div class="skill-tags"><span>Turkish</span><span>Kurdish</span><span>English</span><span>Spanish</span></div>
+</div>
+</div>
+</div>
+</section>
 
-            <div class="project-card featured">
-                <div class="project-top">
-                    <div class="project-tags">
-                        <span class="project-tag featured-tag">⭐ Featured</span>
-                        <span class="project-tag in-progress">🔨 In Progress</span>
-                    </div>
-                </div>
-                <h3>OpenFuture — Stock Risk Analysis API</h3>
-                <p>A REST API built entirely from scratch that analyzes stock risk using 1-year of real historical data from Yahoo Finance. Not a course project — a real system designed with production principles.</p>
+<!-- CONTACT -->
+<section id="contact" class="section section-dark">
+<div class="container contact-container">
+<div class="section-label light">Let's Talk</div>
+<h2 class="light">I'm Ready.<br>Are You Hiring?</h2>
+<p class="contact-desc">I'm actively looking for internships and entry-level backend and systems roles. I learn fast, I don't stop until I understand the root cause, and I will outwork anyone in the room. Give me the opportunity.</p>
+<div class="contact-grid">
+<a href="mailto:abdullah.balaban@icloud.com" class="contact-card">
+<div class="contact-icon-wrap">✉️</div>
+<div>
+<strong>Email</strong>
+<span>abdullah.balaban@icloud.com</span>
+</div>
+</a>
+<a href="https://www.linkedin.com/in/abdullah-balaban-601235355" target="_blank" rel="noopener" class="contact-card">
+<div class="contact-icon-wrap">💼</div>
+<div>
+<strong>LinkedIn</strong>
+<span>abdullah-balaban</span>
+</div>
+</a>
+<a href="https://github.com/Abdullahbalaban72" target="_blank" rel="noopener" class="contact-card">
+<div class="contact-icon-wrap">🐙</div>
+<div>
+<strong>GitHub</strong>
+<span>Abdullahbalaban72</span>
+</div>
+</a>
+</div>
+</div>
+</section>
 
-                <div class="progress-section">
-                    <div class="progress-header">
-                        <span>Build Progress</span>
-                        <span class="progress-pct">70%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="70"></div>
-                    </div>
-                    <div class="progress-steps">
-                        <span class="step done">✓ Database</span>
-                        <span class="step done">✓ Stock API</span>
-                        <span class="step done">✓ Auth Service</span>
-                        <span class="step active">⟳ Auth Routes</span>
-                        <span class="step">○ Middleware</span>
-                        <span class="step">○ Deploy</span>
-                    </div>
-                </div>
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Abdullah Balaban &nbsp;·&nbsp; Built from scratch, just like everything else.</p>
+</footer>
 
-                <div class="project-features">
-                    <div class="feature">
-                        <span class="feature-icon">📊</span>
-                        <div>
-                            <strong>3 Core Endpoints</strong>
-                            <span>Live stock info, risk analysis, full report with volatility &amp; projections</span>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <span class="feature-icon">🔐</span>
-                        <div>
-                            <strong>Security Architecture</strong>
-                            <span>User auth, API key management, rate limiting, input validation</span>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <span class="feature-icon">🗄️</span>
-                        <div>
-                            <strong>Real Database Design</strong>
-                            <span>5-table SQLite schema with foreign keys, indexes &amp; auto-update triggers</span>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <span class="feature-icon">🏛️</span>
-                        <div>
-                            <strong>MVC Architecture</strong>
-                            <span>Clean separation of routes, services, and data layers</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>SQLite</span>
-                    <span>yfinance</span>
-                    <span>REST API</span>
-                    <span>Git</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-top">
-                    <span class="project-tag ongoing">📈 Ongoing</span>
-                </div>
-                <h3>LeetCode — DSA Problem Solving</h3>
-                <p>Solving 20+ problems following the NeetCode 150 roadmap, covering arrays, hash maps, stacks, queues, and sliding window patterns. Studying Big O for every solution.</p>
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>Algorithms</span>
-                    <span>Data Structures</span>
-                    <span>Big O Analysis</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section section-alt">
-        <div class="container">
-            <div class="section-label">What I Know</div>
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon">💻</div>
-                    <h4>Languages</h4>
-                    <div class="skill-tags"><span>Python</span><span>SQL</span><span>HTML</span></div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">⚙️</div>
-                    <h4>Backend</h4>
-                    <div class="skill-tags"><span>REST API</span><span>MVC</span><span>Rate Limiting</span><span>Input Validation</span></div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">🧰</div>
-                    <h4>Frameworks & Tools</h4>
-                    <div class="skill-tags"><span>Flask</span><span>yfinance</span><span>Git</span><span>Postman</span><span>VS Code</span></div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">🗄️</div>
-                    <h4>Database</h4>
-                    <div class="skill-tags"><span>SQLite</span><span>Schema Design</span><span>Triggers</span><span>Indexing</span></div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">🧠</div>
-                    <h4>CS Concepts</h4>
-                    <div class="skill-tags"><span>Arrays</span><span>Hash Maps</span><span>Stacks</span><span>Queues</span><span>Big O</span></div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">🌍</div>
-                    <h4>Languages Spoken</h4>
-                    <div class="skill-tags"><span>Turkish</span><span>Kurdish</span><span>English</span><span>Spanish</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section section-dark">
-        <div class="container contact-container">
-            <div class="section-label light">Let's Talk</div>
-            <h2 class="light">I'm Ready.<br>Are You Hiring?</h2>
-            <p class="contact-desc">I'm actively looking for internships and entry-level backend roles. I prioritize learning and growth over everything else — give me the opportunity and I will outwork anyone in the room.</p>
-            <div class="contact-grid">
-                <a href="mailto:abdullah.balaban@icloud.com" class="contact-card">
-                    <div class="contact-icon-wrap">✉️</div>
-                    <div>
-                        <strong>Email</strong>
-                        <span>abdullah.balaban@icloud.com</span>
-                    </div>
-                </a>
-                <a href="https://www.linkedin.com/in/abdullah-balaban-601235355" target="_blank" rel="noopener" class="contact-card">
-                    <div class="contact-icon-wrap">💼</div>
-                    <div>
-                        <strong>LinkedIn</strong>
-                        <span>abdullah-balaban</span>
-                    </div>
-                </a>
-                <a href="https://github.com/Abdullahbalaban72" target="_blank" rel="noopener" class="contact-card">
-                    <div class="contact-icon-wrap">🐙</div>
-                    <div>
-                        <strong>GitHub</strong>
-                        <span>Abdullahbalaban72</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Abdullah Balaban &nbsp;·&nbsp; Built from scratch, just like everything else.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
